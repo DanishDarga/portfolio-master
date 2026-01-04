@@ -37,7 +37,7 @@ const HeroSection = () => {
 
           {/* Main heading */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-slide-up">
-            Hi, I'm <span className="text-gradient">Your Name</span>
+            Hi, I'm <span className="text-gradient">Danish Ahmed Darga</span>
           </h1>
 
           {/* Subtitle */}

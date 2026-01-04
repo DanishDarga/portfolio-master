@@ -9,8 +9,8 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "student@university.edu",
-    href: "mailto:student@university.edu",
+    value: "danishdarga@gmail.com",
+    href: "mailto:danishdarga@gmail.com",
   },
   {
     icon: Phone,

@@ -7,7 +7,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           {/* Copyright */}
           <p className="text-sm text-muted-foreground flex items-center gap-1">
-            © {new Date().getFullYear()} Student Name. Built with
+            © {new Date().getFullYear()} Danish Ahmed Darga. Built with
             <Heart className="w-4 h-4 text-primary fill-primary" />
           </p>
 
