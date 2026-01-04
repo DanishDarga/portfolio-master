@@ -71,13 +71,17 @@ const HeroSection = () => {
           {/* Social Links */}
           <div className="flex items-center justify-center gap-4 animate-slide-up pb-20" style={{ animationDelay: "0.4s" }}>
             <a
-              href="#"
+              href="https://github.com/DanishDarga"
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 rounded-full bg-secondary/50 border border-border hover:border-primary hover:bg-primary/10 transition-all duration-300"
             >
               <Github className="w-5 h-5" />
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/danish-ahmed-darga-0b3009246"
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 rounded-full bg-secondary/50 border border-border hover:border-primary hover:bg-primary/10 transition-all duration-300"
             >
               <Linkedin className="w-5 h-5" />
