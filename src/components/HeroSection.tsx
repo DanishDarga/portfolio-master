@@ -69,7 +69,7 @@ const HeroSection = () => {
           </div>
 
           {/* Social Links */}
-          <div className="flex items-center justify-center gap-4 animate-slide-up" style={{ animationDelay: "0.4s" }}>
+          <div className="flex items-center justify-center gap-4 animate-slide-up pb-20" style={{ animationDelay: "0.4s" }}>
             <a
               href="#"
               className="p-3 rounded-full bg-secondary/50 border border-border hover:border-primary hover:bg-primary/10 transition-all duration-300"
@@ -83,7 +83,7 @@ const HeroSection = () => {
               <Linkedin className="w-5 h-5" />
             </a>
             <a
-              href="#"
+              href="mailto:danishdarga@gmail.com"
               className="p-3 rounded-full bg-secondary/50 border border-border hover:border-primary hover:bg-primary/10 transition-all duration-300"
             >
               <Mail className="w-5 h-5" />
@@ -92,7 +92,7 @@ const HeroSection = () => {
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce">
           <ArrowDown className="w-6 h-6 text-muted-foreground" />
         </div>
       </div>

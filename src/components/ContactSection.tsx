@@ -15,13 +15,13 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 234 567 890",
-    href: "tel:+1234567890",
+    value: "+91 9606389614",
+    href: "tel:+919606389614",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "University Campus, City",
+    value: "Belagavi, Karnataka, India",
     href: "#",
   },
 ];
