@@ -62,7 +62,7 @@ const Header = () => {
             <User className="w-5 h-5 text-primary" />
           </div>
           <div className="hidden sm:block">
-            <h1 className="font-semibold text-foreground">Student Name</h1>
+            <h1 className="font-semibold text-foreground">Danish Ahmed Darga</h1>
             <p className="text-xs text-muted-foreground">
               Semester 6 • CS Department
             </p>
