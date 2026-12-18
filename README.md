@@ -1,73 +1,74 @@
-# Welcome to your Lovable project
+# Danish Ahmed Darga - Portfolio
 
-## Project info
+A personal developer portfolio built with React, Vite, TypeScript, and Tailwind CSS.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+- Responsive portfolio sections for profile, learning, assignments, skills, projects, and contact
+- Smooth navigation and mobile menu
+- EmailJS-powered contact form
+- Accessible icons and external links
+- Dark theme with reusable glass-card and gradient styles
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- EmailJS
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Local Development
 
-Changes made via Lovable will be committed automatically to this repo.
+Prerequisites:
 
-**Use your preferred IDE**
+- Node.js 20 or newer
+- npm
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The development server runs at `http://localhost:8080`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Production Build
 
-**Use GitHub Codespaces**
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+The production output is written to `dist/`.
 
-## What technologies are used for this project?
+## Contact Form Configuration
 
-This project is built with:
+Create a local `.env` file from the example:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```bash
+cp .env.example .env
+```
 
-## How can I deploy this project?
+Then add values for these variables:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+```text
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+VITE_EMAILJS_PUBLIC_KEY=your_public_key
+```
 
-## Can I connect a custom domain to my Lovable project?
+Create an EmailJS account, add an email service, and configure a template that accepts `from_name`, `from_email`, and `message`.
 
-Yes, you can!
+For GitHub Pages or another static host, set the variables in the deployment provider's environment settings. Never place private credentials in `VITE_*` variables; Vite exposes these values to browser code.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Deployment
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This app can be deployed as a static Vite site. Use `dist/` as the publish directory on your preferred hosting platform.
+
+## Links
+
+- GitHub: https://github.com/DanishDarga
+- LinkedIn: https://www.linkedin.com/in/danish-ahmed-darga-0b3009246
+- Email: mailto:danishdarga@gmail.com

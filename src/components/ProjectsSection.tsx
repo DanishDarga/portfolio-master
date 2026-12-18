@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Folder } from "lucide-react";
+import { Github, Folder } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const projects = [
@@ -6,32 +6,28 @@ const projects = [
     title: "E-Commerce Platform",
     description: "A full-stack e-commerce solution with product management, shopping cart, and secure checkout functionality.",
     technologies: ["React", "Node.js", "MongoDB", "Stripe"],
-    github: "#",
-    live: "#",
+    github: "https://github.com/DanishDarga",
     featured: true,
   },
   {
     title: "Task Management App",
     description: "Collaborative task manager with real-time updates, drag-and-drop, and team features.",
     technologies: ["React", "Firebase", "Tailwind CSS"],
-    github: "#",
-    live: "#",
+    github: "https://github.com/DanishDarga",
     featured: true,
   },
   {
     title: "Weather Dashboard",
     description: "Real-time weather application with location search, forecasts, and interactive maps.",
     technologies: ["JavaScript", "OpenWeather API", "CSS3"],
-    github: "#",
-    live: "#",
+    github: "https://github.com/DanishDarga",
     featured: false,
   },
   {
     title: "Portfolio Generator",
     description: "Dynamic portfolio builder that generates websites from JSON configuration.",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
-    github: "#",
-    live: "#",
+    github: "https://github.com/DanishDarga",
     featured: false,
   },
 ];
@@ -70,15 +66,12 @@ const ProjectsSection = () => {
                   <div className="flex gap-2">
                     <a
                       href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} on GitHub`}
                       className="p-2 rounded-lg hover:bg-secondary transition-colors"
                     >
                       <Github className="w-5 h-5 text-muted-foreground hover:text-foreground" />
-                    </a>
-                    <a
-                      href={project.live}
-                      className="p-2 rounded-lg hover:bg-secondary transition-colors"
-                    >
-                      <ExternalLink className="w-5 h-5 text-muted-foreground hover:text-foreground" />
                     </a>
                   </div>
                 </div>
@@ -116,15 +109,12 @@ const ProjectsSection = () => {
                   <div className="flex gap-2">
                     <a
                       href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} on GitHub`}
                       className="p-1.5 rounded hover:bg-secondary transition-colors"
                     >
                       <Github className="w-4 h-4 text-muted-foreground hover:text-foreground" />
-                    </a>
-                    <a
-                      href={project.live}
-                      className="p-1.5 rounded hover:bg-secondary transition-colors"
-                    >
-                      <ExternalLink className="w-4 h-4 text-muted-foreground hover:text-foreground" />
                     </a>
                   </div>
                 </div>
@@ -147,9 +137,15 @@ const ProjectsSection = () => {
 
           {/* View More */}
           <div className="text-center mt-12">
-            <Button variant="outline" className="border-border hover:bg-secondary">
+            <Button asChild variant="outline" className="border-border hover:bg-secondary">
+              <a
+                href="https://github.com/DanishDarga"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
               <Github className="w-4 h-4 mr-2" />
               View More on GitHub
+              </a>
             </Button>
           </div>
         </div>
